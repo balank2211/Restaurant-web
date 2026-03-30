@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>My Restaurant Menu</h1>
+
+<div class="menu-container">
+{% for dish in dishes %}
+    <div class="menu-card">
+        <img src="{{ dish.image.url }}" width="200">
+        <h2>{{ dish.name }}</h2>
+        <p>{{ dish.description }}</p>
+        <p><b>₹{{ dish.price }}</b></p>
+    </div>
+{% endfor %}
+</div>
+
+{% endblock %}
